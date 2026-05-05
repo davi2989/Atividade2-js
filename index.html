@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 2</title>
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Classificação dos Triângulos</h1>
+
+    <label>Lado A:</label>
+    <input type="number" id="ladoA"><br><br>
+
+    <label>Lado B:</label>
+    <input type="number" id="ladoB"><br><br>
+
+    <label>Lado C:</label>
+    <input type="number" id="ladoC"><br><br>
+
+    <button onclick="classificar()">Classificar</button>
+
+    <h2 id="res1"></h2>
+
+    <h1>Menu de Bebidas</h1>
+
+    <p>Escolha uma opção:</p>
+    <p>1 - Suco</p>
+    <p>2 - Refrigerante</p>
+    <p>3 - Água</p>
+
+    <input type="number" id="opcao" placeholder="Digite um número...">
+    <button onclick="escolherBebida()">Escolher</button>
+    <h2 id="res2"></h2>
+
+    <h1>Vogal ou Consoante</h1>
+
+    <label>Digite uma letra:</label>
+    <input type="text" id="letra" maxlength="1"><br><br>
+    <button onclick="verificarLetra()">Verificar</button>
+    <h2 id="res3"></h2>
+
+    <h1>Calculadora Simples</h1>
+    <label>Primeiro número:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Segundo número:</label>
+    <input type="number" id="num2"><br><br>
+
+    <label>Operação (+, -, *, /):</label>
+    <input type="text" id="operacao" maxlength="1"><br><br>
+
+    <h1>Conversor de Moedas</h1>
+
+    <label>Valor em Reais (R$):</label>
+    <input type="number" id="valor"><br><br>
+    <h2 id="res4"></h2>
+
+<p>Escolha a moeda:</p>
+<p>1 - Dólar</p>
+<p>2 - Euro</p>
+<p>3 - Peso Argentino</p>
+
+<input type="number" id="moeda" placeholder="Digite a opção"><br><br>
+
+<button onclick="converter()">Converter</button>
+
+<h2 id="res5"></h2>
+<button onclick="calcular()">Calcular</button>
+
+
+
+ <script src="js/javascript.js"></script>
+</body>
+</html>
