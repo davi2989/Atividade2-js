@@ -1,0 +1,65 @@
+/* Reset básico */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Títulos */
+h1 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* Seções (cards) */
+section {
+    background: #ffffff;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+section:hover {
+    transform: scale(1.01);
+}
+
+/* Inputs */
+input {
+    padding: 6px;
+    margin: 4px 4px 4px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+}
+
+/* Botões */
+button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    background: #007BFF;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Resultados */
+h2 {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Classe opcional */
+.resultado {
+    font-weight: bold;
+}
